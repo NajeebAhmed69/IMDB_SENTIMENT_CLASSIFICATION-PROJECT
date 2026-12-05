@@ -209,28 +209,6 @@ Reads each review forward and backward, so it can use word order and context. Tr
 
 ---
 
-## Results
-
-> Replace the placeholders with your own measured values. Do not report numbers you did not measure.
-
-
-### Best model result
-
-- **Best model:** `<model name>`
-- **Misclassified test reviews:** 2,960 out of 25,000
-- **Test accuracy:** approximately 88.2%
-
-### Visual results
-
-Add your own images here:
-
-- Review-length distribution
-- Learning curves for both neural models
-- Confusion matrices for all three models
-- Most positive and most negative words from the baseline
-
----
-
 ## Error Analysis
 
 Reviewing the most confident mistakes showed several patterns:
